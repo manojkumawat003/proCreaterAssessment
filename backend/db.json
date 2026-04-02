@@ -1,0 +1,88 @@
+{
+  "users": [
+    {
+      "id": "1775133163633",
+      "name": "Manoj",
+      "email": "manojkumawat003@gmail.com",
+      "password": "$2b$10$xDDpYYiMS.pZ/2nSg3X5tu/w61kCig5hRukBEyrjWVvPfGPlL0HHO",
+      "role": "user"
+    },
+    {
+      "id": "1775133854765",
+      "name": "admin",
+      "email": "admin@gmail.com",
+      "password": "$2b$10$nA1t1oemknxyOFL0yKwvvO2ewxm8/cB8jsslmDjg4uT04KpOcU.Ca",
+      "role": "admin"
+    },
+    {
+      "id": "1775134223661",
+      "name": "ajay",
+      "email": "ajay@gmail.com",
+      "password": "$2b$10$jximFugiZE9x38I2S10p..9M/h85hsJdzFxI/lcWQkv7I.f/IdTjK",
+      "role": "user"
+    }
+  ],
+  "services": [
+    {
+      "id": "1",
+      "name": "General Consultation",
+      "description": "A 30-minute general consultation with a specialist.",
+      "price": 45,
+      "duration": 20
+    },
+    {
+      "id": "2",
+      "name": "Haircut",
+      "description": "Professional haircut and styling.",
+      "price": 30,
+      "duration": 45
+    }
+  ],
+  "bookings": [
+    {
+      "id": "1775133171520",
+      "userId": "1775133163633",
+      "serviceId": "1",
+      "serviceName": "General Consultation",
+      "date": "2026-04-24",
+      "time": "09:00",
+      "status": "cancelled"
+    },
+    {
+      "id": "1775133175410",
+      "userId": "1775133163633",
+      "serviceId": "2",
+      "serviceName": "Haircut",
+      "date": "2026-04-02",
+      "time": "09:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "1775133214845",
+      "userId": "1775133163633",
+      "serviceId": "1",
+      "serviceName": "General Consultation",
+      "date": "2026-04-02",
+      "time": "09:00",
+      "status": "pending"
+    },
+    {
+      "id": "1775134162409",
+      "userId": "1775133163633",
+      "serviceId": "2",
+      "serviceName": "Haircut",
+      "date": "2026-04-02",
+      "time": "09:00",
+      "status": "pending"
+    },
+    {
+      "id": "1775134264122",
+      "userId": "1775134223661",
+      "serviceId": "1",
+      "serviceName": "General Consultation",
+      "date": "2026-04-02",
+      "time": "08:13",
+      "status": "confirmed"
+    }
+  ]
+}

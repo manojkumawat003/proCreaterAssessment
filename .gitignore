@@ -1,0 +1,30 @@
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+.env
+
+# Flutter
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+ios/.generated/
+ios/Flutter/App.framework
+ios/Flutter/Flutter.framework
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+android/app/src/main/res/values/strings.xml
+android/local.properties
+*.keystore
+*.jks
+*.p12
+*.pem
+lib/generated_plugin_registrant.dart
+
+# Misc
+.DS_Store
+*.log
+# db.json (keep for MVP snapshot or ignore for real DB)
+# backend/db.json
