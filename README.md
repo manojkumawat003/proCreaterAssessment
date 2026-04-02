@@ -66,3 +66,10 @@ Documentation of AI assistance per requirement.
 Detailed instructions are in `netlify_deployment_guide.md`.
 - **Backend**: Converted to Netlify Functions using `serverless-http`.
 - **Frontend**: Configured for static hosting with SPA routing logic.
+
+🌍 Live URLs:
+Frontend App: https://sage-frangipane-4da52f.netlify.app
+Backend API: https://benevolent-froyo-3489b0.netlify.app/api/services
+🔗 GitHub Repositories:
+Frontend: manojkumawat003/proCreaterFrontend
+Backend: manojkumawat003/proCreaterBackend

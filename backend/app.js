@@ -26,15 +26,27 @@ app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
 // --- DB Helpers ---
-const readDB = () => {
+let dbMemory = { users: [], services: [], bookings: [] };
+
+try {
+  // Use require for the initial state to ensure it's bundled by Netlify/esbuild
+  dbMemory = require('./db.json');
+  console.log('DB initialized from bundled json');
+} catch (e) {
+  console.error('DB init failed, using empty state:', e.message);
+}
+
+const readDB = () => dbMemory;
+
+const writeDB = (data) => {
+  dbMemory = data;
   try {
-    return JSON.parse(fs.readFileSync(DB_FILE, 'utf8'));
+    fs.writeFileSync(DB_FILE, JSON.stringify(data, null, 2));
   } catch (e) {
-    return { users: [], services: [], bookings: [] };
+    // Silently handle read-only filesystem (common in serverless)
+    console.warn('Disk write failed (expected in serverless):', e.message);
   }
 };
-
-const writeDB = (data) => fs.writeFileSync(DB_FILE, JSON.stringify(data, null, 2));
 
 // --- Auth Middleware ---
 const authenticateToken = (req, res, next) => {

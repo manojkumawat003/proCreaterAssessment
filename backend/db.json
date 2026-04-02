@@ -27,15 +27,36 @@
       "id": "1",
       "name": "General Consultation",
       "description": "A 30-minute general consultation with a specialist.",
-      "price": 45,
-      "duration": 20
+      "price": 50,
+      "duration": 30
     },
     {
       "id": "2",
-      "name": "Haircut",
-      "description": "Professional haircut and styling.",
+      "name": "Haircut & Styling",
+      "description": "Professional haircut and styling by experienced barbers.",
       "price": 30,
       "duration": 45
+    },
+    {
+      "id": "3",
+      "name": "Massage Therapy",
+      "description": "Relaxing 60-minute full body massage therapy.",
+      "price": 80,
+      "duration": 60
+    },
+    {
+      "id": "4",
+      "name": "Dental Checkup",
+      "description": "Standard dental cleaning and consultation.",
+      "price": 100,
+      "duration": 30
+    },
+    {
+      "id": "5",
+      "name": "Personal Training",
+      "description": "One-on-one fitness session with a certified trainer.",
+      "price": 60,
+      "duration": 60
     }
   ],
   "bookings": [
